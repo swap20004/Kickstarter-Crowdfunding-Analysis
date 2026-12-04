@@ -38,3 +38,7 @@ https://drive.google.com/drive/folders/1ZNx3HeeDGtSBGxWf_tWRlkadFvZ00Jvm?usp=sha
 * Created multiple visualizations covering campaign outcomes, goal ranges, geographic distribution, category performance, yearly trends, and top-funded projects.
 * Added interactive filters (Year, Quarter, Month, and Reset) to allow dynamic exploration of crowdfunding data.
   
+
+  ## Dashboard
+
+  <img width="932" height="797" alt="Screenshot 2026-12-04 165539" src="https://github.com/user-attachments/assets/b65ae9ef-8f7b-4437-a208-20deaf671369" />
