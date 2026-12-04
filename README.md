@@ -27,5 +27,14 @@ https://drive.google.com/drive/folders/1ZNx3HeeDGtSBGxWf_tWRlkadFvZ00Jvm?usp=sha
 
   https://github.com/swap20004/Kickstarter-Crowdfunding-Analysis/blob/main/Screenshot%202026-12-04%20165539.png
 
-  
+
+  ## Process
+
+* Used a Kickstarter crowdfunding dataset containing project details such as category, country, launch timeline, funding goal, pledged amount, backers count, and     campaign state.
+* Performed data cleaning and preprocessing using Microsoft Excel.
+* Handled missing values, standardized date fields, and grouped funding goals into range buckets for analysis.
+* Structured the dataset for visualization and created calculated measures for KPIs such as Success Rate, Average Campaign Duration, Backers Count, and Total         Amount Raised.
+* Imported the cleaned dataset into Power BI / Tableau.
+* Created multiple visualizations covering campaign outcomes, goal ranges, geographic distribution, category performance, yearly trends, and top-funded projects.
+* Added interactive filters (Year, Quarter, Month, and Reset) to allow dynamic exploration of crowdfunding data.
   
