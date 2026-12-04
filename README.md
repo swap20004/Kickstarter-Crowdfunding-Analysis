@@ -25,5 +25,7 @@ https://drive.google.com/drive/folders/1ZNx3HeeDGtSBGxWf_tWRlkadFvZ00Jvm?usp=sha
 
   ## Dashboard Interaction
 
-Screenshot 2026-12-04 165539.png
+  https://github.com/swap20004/Kickstarter-Crowdfunding-Analysis/blob/main/Screenshot%202026-12-04%20165539.png
+
+  
   
