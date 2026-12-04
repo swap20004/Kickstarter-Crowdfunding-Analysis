@@ -1,19 +1,28 @@
-# Kickstarter-Crowdfunding-Analysis
-## Description
+# Kickstarter-Crowdfunding-Analytics-Dashboard
 
-This project focuses on analyzing Kickstarter crowdfunding campaign data to understand project performance, funding trends, campaign success rates, and backer contributions.
-Using Excel, MySQL, Power BI, and Tableau, the project transforms raw crowdfunding data into meaningful business insights through data analysis and interactive visualizations.
-The dashboard provides an overview of important KPIs such as Successful Project Percentage, Average Campaign Duration, Total Backers, and Total Amount Raised. It also helps analyze project outcomes across different countries, categories, funding goal ranges, and time periods.
+This project focuses on analyzing Kickstarter crowdfunding campaign data to understand project success rates, funding trends, backer engagement, and category performance. The dashboard was built using Microsoft Excel and Power BI/Tableau to transform raw crowdfunding data into meaningful insights through interactive visualizations.
 
 
-## Project Objective
+## DataSet Used
+https://drive.google.com/drive/folders/1ZNx3HeeDGtSBGxWf_tWRlkadFvZ00Jvm?usp=sharing
 
-The main objective of this project is to analyze crowdfunding campaign performance and identify the factors that influence project success.
-Key objectives include:
-Analyze the overall success and failure rates of crowdfunding projects.
-Identify countries with the highest number of crowdfunding campaigns.
-Understand successful project distribution across different categories.
-Evaluate the relationship between funding goals and project success.
-Analyze campaign trends by year, quarter, and month.
-Identify top-performing projects based on backer count and amount raised.
-Create interactive dashboards to support data-driven decision-making.
+
+## Questions(KPI)
+
+* Successful Projects (%)
+* Average Days
+* Backers Count
+* Amount Raised
+* Number of Projects by Outcome
+* % of Successful Project by Goal Range
+* Number of Projects by Country
+* Number of Projects by Category
+* Total No of Projects Created by Year, Quarter, Month
+* % of Successful Project by Category
+* Top Successful Project Based on Backers Count
+* Top Successful Project Based on Amount Raised
+
+
+  ## Dashboard Interaction
+
+  
