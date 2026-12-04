@@ -55,4 +55,4 @@ https://drive.google.com/drive/folders/1ZNx3HeeDGtSBGxWf_tWRlkadFvZ00Jvm?usp=sha
 
   ## Final Conclusion
 
-The Kickstarter Crowdfunding Analytics Dashboard provides valuable insights into campaign performance, funding dynamics, and backer behavior. By visualizing crowdfunding data through interactive dashboards, creators and analysts can identify realistic funding goal ranges, benchmark category success rates, and understand key drivers behind successful campaigns.
+  The Kickstarter Crowdfunding Analytics Dashboard provides valuable insights into campaign performance, funding dynamics, and backer behavior. By visualizing        crowdfunding data through interactive dashboards, creators and analysts can identify realistic funding goal ranges, benchmark category success rates, and           understand key drivers behind successful campaigns.
